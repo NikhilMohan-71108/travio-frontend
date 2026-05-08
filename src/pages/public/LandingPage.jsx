@@ -105,15 +105,31 @@ export default function LandingPage() {
         <div className="relative z-10 max-w-7xl mx-auto px-6 py-10">
  
           {/* NAVBAR */}
-          <nav className="flex items-center justify-between">
+          
+          <nav className="flex items-center justify-between px-6 py-4">
+            {/* LEFT SIDE */}
+            <div className="flex flex-col">
+                {/* Logo + Travio */}
+            <div className="flex items-center gap-2">
+              <img
+             src="src/assets/images/logo.jpg"
+              alt="Travio Logo"
+               className="w-12 h-12 object-contain"
+               />
+
             <h1 className="text-4xl font-black text-[#c95f24] tracking-wide">
               Travio  
             </h1>
- 
-            <div className="hidden md:flex gap-8 text-sm font-semibold">
+            </div>
+            {/* Tagline under Travio */}
+                <p className="text-sm text-gray-700 font-semibold ml-16">
+                 Where Every Journey Begins
+                 </p>
+              </div>
+           <div className="hidden md:flex gap-6 text-sm font-semibold ml-[-20px]">
               <a href="/" className="hover:text-[#c95f24] transition">Bookings</a>
               <a href="/" className="hover:text-[#c95f24] transition">Offers</a>
-              <a href="/" className="hover:text-[#c95f24] transition">NeedHelp?</a>
+              <a href="/" className="hover:text-[#c95f24] transition">Help?</a>
               
             </div>
  
@@ -127,9 +143,6 @@ export default function LandingPage() {
  
             {/* LEFT */}
             <div>
-             <p className="uppercase tracking-[6px] bg-gradient-to-r from-orange-500 via-red-500 to-pink-500 text-transparent bg-clip-text text-xs font-semibold mb-3">
-                   Where Every Journey Begins
-                </p>
  
               <h1 className="text-5xl md:text-7xl font-black leading-tight">
                 Travel{" "}
